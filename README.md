@@ -5,25 +5,29 @@
 
   <p><strong>Yeni Nesil Çoklu Sağlayıcılı Yapay Zekâ Kodlama Stüdyosu</strong></p>
 
+**🇹🇷 Türkçe** · [🇬🇧 English](./README.en.md) · [🇪🇸 Español](./README.es.md) · [🇷🇺 Русский](./README.ru.md)
+
   <p>
     <a href="https://github.com/voltYazilim/xras-releases/releases/latest">
       <img src="https://img.shields.io/github/v/release/voltYazilim/xras-releases?label=Beta%20S%C3%BCr%C3%BCm&color=e11d48&style=for-the-badge" alt="Son Beta Sürüm" />
     </a>
     <a href="https://github.com/voltYazilim/xras-releases/releases/latest">
-      <img src="https://img.shields.io/badge/Platform-Windows%20x64-18181b?style=for-the-badge&logo=windows" alt="Windows x64" />
+      <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-18181b?style=for-the-badge" alt="Windows | macOS | Linux" />
     </a>
     <a href="https://github.com/voltYazilim/xras-releases/issues">
       <img src="https://img.shields.io/badge/Beta-Geri%20Bildirim%20G%C3%B6nder-27272a?style=for-the-badge" alt="Geri Bildirim" />
     </a>
-    <img src="https://img.shields.io/badge/T%C3%BCrk%20Yap%C4%B1m%C4%B1d%C4%B1r-%F0%9F%87%B9%F0%9F%87%B7-be123c?style=for-the-badge" alt="Türk Yapımıdır" />
+    <img src="https://img.shields.io/badge/T%C3%BCrk%20Yap%C4%B1m%C4%B1d%C4%B1r-%F0%9F%87%B9%F0%9F%87%B7-be123c?style=for-the-badge" alt="🇹🇷 Türk Yapımıdır" />
   </p>
 
   <p>
-    <a href="https://github.com/voltYazilim/xras-releases/releases/latest"><strong>Son Sürümü İndir (Windows)</strong></a>
+    <a href="https://github.com/voltYazilim/xras-releases/releases/latest"><strong>Son Sürümü İndir (Windows · macOS · Linux)</strong></a>
     &nbsp;·&nbsp;
     <a href="#arayuzden-kareler">Ekran Görüntüleri</a>
     &nbsp;·&nbsp;
     <a href="#one-cikan-ozellikler">Özellikler</a>
+    &nbsp;·&nbsp;
+    <a href="#indirme-ve-kurulum">Kurulum</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/voltYazilim/xras-releases/issues/new?labels=beta-feedback,bug">Hata Bildir / Öneri Paylaş</a>
   </p>
@@ -31,7 +35,7 @@
 
 ---
 
-> **Beta Sürüm Notu:** Xras şu anda aktif **BETA** aşamasındadır. Uygulama içindeki **Geri bildirim** düğmesini kullanarak veya doğrudan [GitHub Issues](https://github.com/voltYazilim/xras-releases/issues) üzerinden hata bildirebilir, yeni özellik önerebilirsiniz.
+> **Beta Sürüm Notu:** Xras şu anda aktif **BETA** aşamasındadır ve `v0.3.0` itibarıyla **Windows, macOS ve Linux** için tam çoklu platform desteği sunar. Uygulama içindeki **Geri bildirim** düğmesini kullanarak veya doğrudan [GitHub Issues](https://github.com/voltYazilim/xras-releases/issues) üzerinden hata bildirebilir, yeni özellik önerebilirsiniz.
 
 ## Xras Nedir?
 
@@ -47,7 +51,7 @@ Tek bir sağlayıcıya veya tek bir modele bağlı kalmadan; **Anthropic Claude*
 <sub><i>Not: Aşağıdaki ekran görüntülerinde arayüz deneyimini göstermek amacıyla temsili bir proje (<code>novapay-web</code>) ve yaygın olarak bilinen seçkin yapay zekâ modelleri kullanılmıştır.</i></sub>
 
 ### 1. Basit Mod — Fikirden Ürüne Hızlı Başlangıç
-Kod yazmaya sıfırdan veya hazır şablonlarla saniyeler içinde başlayın. İstediğiniz modeli seçin, görevinizi Türkçe veya İngilizce anlatın, gerisini Xras ile birlikte inşa edin.
+Kod yazmaya sıfırdan veya hazır şablonlarla saniyeler içinde başlayın. İstediğiniz modeli seçin, görevinizi kendi dilinizde (Türkçe, İngilizce, İspanyolca veya Rusça) anlatın, gerisini Xras ile birlikte inşa edin.
 
 ![Xras Basit Mod Başlangıç Ekranı](./assets/showcase-simple-home.png)
 
@@ -83,9 +87,10 @@ API anahtarlarınızı işletim sisteminin güvenli anahtar zincirinde saklayın
 | **Canlı Terminal & Düşünce Akışı** | Uzun çalışan komutların canlı stdout/stderr akışını satıra tıklayarak anlık izleyin; modelin düşünce özetini gerçek zamanlı takip edin. |
 | **Gömülü Tarayıcı & Canlı Önizleme** | Web uygulamalarınızı masaüstü, tablet ve mobil görünümlerde uygulama içinden çıkmadan test edin. |
 | **Alt Ajanlar & Akıllı Oturum Yönetimi** | Karmaşık görevleri alt ajanlara paralel dağıtın, projelere göre düzenlenmiş oturumlarda anında arama yapın ve geçmiş oturumları içe aktarın. |
-| **Meşgulken Sıraya Alma & Şimdi Gönder** | Ajan çalışırken ek talimatlarınızı sıraya alın (`Enter`) veya acil yönlendirmeyi anında gönderin (`Ctrl+Enter`). |
-| **İmzalı Otomatik Güncelleme** | Yeni sürümler yayımlandığında uygulama içinden tek tıkla güvenli ve imzalı güncelleme alın. |
-| **Tam Türkçe & İngilizce Arayüz** | Türkiye'de geliştirilmiş, yerel dil kalitesi yüksek, WCAG 2.1 AA erişilebilirlik standartlarına uyumlu koyu ve açık tema. |
+| **Meşgulken Sıraya Alma & Şimdi Gönder** | Ajan çalışırken ek talimatlarınızı sıraya alın (`Enter`) veya acil yönlendirmeyi anında gönderin (`Ctrl+Enter` / `Cmd+Enter`). |
+| **3 İşletim Sistemi Desteği** | **Windows x64**, **macOS (Apple Silicon M1–M4 & Intel)** ve **Linux (Ubuntu / Debian)** için yerel masaüstü kurulum paketleri. |
+| **İmzalı Otomatik Güncelleme** | Yeni sürümler yayımlandığında Windows (NSIS), macOS (`.app.tar.gz`) ve Linux (`.AppImage`) üzerinden tek tıkla güvenli ve imzalı güncelleme alın. |
+| **4 Tam Arayüz Dili & Erişilebilirlik** | **Türkçe, English, Español, Русский** dillerinde eksiksiz arayüz; Türkiye'de geliştirilmiş, WCAG 2.1 AA erişilebilirlik standartlarına uyumlu koyu ve açık tema. |
 
 ---
 
@@ -100,11 +105,46 @@ API anahtarlarınızı işletim sisteminin güvenli anahtar zincirinde saklayın
 
 ---
 
-## İndirme ve Kurulum (Windows x64)
+<a id="indirme-ve-kurulum"></a>
+## İndirme ve Kurulum (`v0.3.0` · Windows, macOS, Linux)
 
-1. [Son Sürüm (Releases)](https://github.com/voltYazilim/xras-releases/releases/latest) sayfasına gidin.
-2. **`Xras_x.x.x_x64-setup.exe`** (önerilen) veya **`.msi`** kurulum paketini indirin ve çalıştırın.
-3. Kurulum tamamlandıktan sonra Xras yeni sürümleri arka planda otomatik kontrol eder; güncelleme geldiğinde üst çubuktaki **Güncelle** düğmesiyle tek tıkla güncelleyebilirsiniz.
+Tüm platformlar için en güncel kurulum dosyalarını [Son Sürüm (Releases)](https://github.com/voltYazilim/xras-releases/releases/latest) sayfasından indirebilirsiniz.
+
+### Windows (x64)
+
+- **`Xras_x.x.x_x64-setup.exe`** — NSIS kurulum paketi (**önerilen**, uygulama içi tek tıkla otomatik güncelleme destekli)
+- **`Xras_x.x.x_x64_en-US.msi`** — Standart MSI kurulum paketi
+
+İndirdiğiniz kurulum dosyasını çalıştırıp kurulumu tamamlayın.
+
+### macOS (Apple Silicon M1–M4 & Intel)
+
+- **`Xras_x.x.x_aarch64.dmg`** — Apple Silicon Mac'ler için (M1, M2, M3, M4)
+- **`Xras_x.x.x_x64.dmg`** — Intel işlemcili Mac'ler için (x64)
+
+`.dmg` dosyasını açın ve **Xras** uygulamasını **Applications (Uygulamalar)** klasörüne sürükleyin. Yeni sürümler yayımlandığında imzalı `.app.tar.gz` paketleri üzerinden uygulama içi tek tıkla otomatik güncelleme desteklenir.
+
+> **macOS Beta Gatekeeper Notu:** Beta sürümleri ad-hoc imzalı olduğundan ilk açılışta macOS tanımlanamayan geliştirici uyarısı gösterebilir. Uygulamaya izin vermek için **Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç** seçeneğini kullanabilir veya Terminal üzerinden aşağıdaki komutu çalıştırabilirsiniz:
+>
+> ```bash
+> xattr -cr /Applications/Xras.app
+> ```
+
+### Linux — Ubuntu / Debian (Ubuntu 22.04+, 24.04, Debian 12+)
+
+- **`.deb` Paketi:**
+
+  ```bash
+  sudo apt install ./Xras_x.x.x_amd64.deb
+  ```
+
+- **Taşınabilir `.AppImage`** *(uygulama içi tek tıkla otomatik güncelleme destekli)*:
+
+  ```bash
+  chmod +x Xras_x.x.x_amd64.AppImage && ./Xras_x.x.x_amd64.AppImage
+  ```
+
+> **Otomatik Güncellemeler:** Kurulum tamamlandıktan sonra Xras yeni sürümleri arka planda otomatik kontrol eder; güncelleme geldiğinde üst çubuktaki **Güncelle** düğmesiyle tek tıkla imzalı güncelleme alabilirsiniz *(Windows NSIS, macOS `.app.tar.gz` ve Linux `.AppImage`)*.
 
 ---
 
